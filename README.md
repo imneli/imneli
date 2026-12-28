@@ -1,14 +1,15 @@
 ```javascript
-class Developer {
-  name = "Matheus Montovaneli";
-  profession = "Full Stack Developer";
-  languages = ["Typescript", "Node.js"];
-  skills = ["React", "Node.js", "Git"];
-  contact = {
-    email: "contatodoneli@email.com",
-  };
+public record Developer
+{
+    public string Name       { get; } = "Matheus Montovaneli";
+    public string Role       { get; } = "Full Stack Developer";
+    public string[] Stack    { get; } = ["C#", "Python", "TypeScript", "Node.js", "React"];
+    public string[] Building { get; } = ["Holofote 🔦: radar open source de contratos públicos"];
+    public string Contact    { get; } = "contatodoneli@email.com";
+
+    public string Status() => "building stuff..";
 }
 
-const dev = new Developer();
-console.log(dev);
+var dev = new Developer();
+Console.WriteLine(dev.Status());
 ```
